@@ -1,0 +1,16 @@
+# Node / API tests
+api-tests/node_modules/
+api-tests/dist/
+api-tests/.env
+
+# Java / Maven mobile tests
+mobile-tests/target/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
